@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "XWV596AVGJ.com.nursevarsity.nurse-varsity",
+        "paths": [ "/redirect/*" ]
+      }
+    ]
+  }
+}

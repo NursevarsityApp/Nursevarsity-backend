@@ -1,0 +1,2457 @@
+{
+  "A": [
+    {
+      "term": "Anatomy",
+      "definition": "The branch of science concerned with the bodily structure of humans, animals, and other living organisms, especially as revealed by dissection and the separation of parts.",
+      "pronunciation": "uh-NAT-uh-mee",
+      "category": "Medical Science, Biology",
+      "example": "Studying human anatomy is fundamental for medical students.",
+      "relatedTerms": [
+        "Physiology",
+        "Histology",
+        "Pathology",
+        "Morphology"
+      ],
+      "references": [
+        "Gray's Anatomy",
+        "Netter's Atlas of Human Anatomy"
+      ]
+    },
+    {
+      "term": "Antibiotic",
+      "definition": "A medicine (such as penicillin or its derivatives) that inhibits the growth of or destroys microorganisms.",
+      "pronunciation": "an-tee-by-OT-ik",
+      "category": "Pharmacology, Infectious Disease",
+      "example": "The doctor prescribed an antibiotic to treat the bacterial infection.",
+      "relatedTerms": [
+        "Antiviral",
+        "Antifungal",
+        "Bacteria",
+        "Resistance"
+      ],
+      "references": [
+        "World Health Organization (WHO)",
+        "Centers for Disease Control and Prevention (CDC)"
+      ]
+    },
+    {
+      "term": "Anemia",
+      "definition": "A condition in which the blood doesn't have enough healthy red blood cells. Anemia is most often caused by a lack of iron in the body.",
+      "pronunciation": "uh-NEE-mee-uh",
+      "category": "Hematology, Internal Medicine",
+      "example": "Symptoms of anemia include fatigue, pale skin, and shortness of breath.",
+      "relatedTerms": [
+        "Iron deficiency",
+        "Hemoglobin",
+        "Erythrocytes",
+        "Thalassemia"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "National Heart, Lung, and Blood Institute (NHLBI)"
+      ]
+    },
+    {
+      "term": "Arthritis",
+      "definition": "Inflammation of one or more joints, causing pain and stiffness that can worsen with age.",
+      "pronunciation": "ar-THRY-tis",
+      "category": "Rheumatology, Orthopedics",
+      "example": "Osteoarthritis is the most common type of arthritis, affecting millions worldwide.",
+      "relatedTerms": [
+        "Osteoarthritis",
+        "Rheumatoid arthritis",
+        "Joint",
+        "Inflammation",
+        "Gout"
+      ],
+      "references": [
+        "Arthritis Foundation",
+        "American College of Rheumatology"
+      ]
+    },
+    {
+      "term": "Asthma",
+      "definition": "A chronic respiratory condition characterized by inflammation and narrowing of the airways, leading to symptoms like wheezing, shortness of breath, chest tightness, and coughing.",
+      "pronunciation": "AZ-muh",
+      "category": "Pulmonology, Allergy & Immunology",
+      "example": "Many people with asthma use an inhaler to manage their symptoms during an attack.",
+      "relatedTerms": [
+        "Bronchitis",
+        "Allergy",
+        "Inhaler",
+        "Wheezing",
+        "COPD"
+      ],
+      "references": [
+        "Asthma and Allergy Foundation of America (AAFA)",
+        "Global Initiative for Asthma (GINA)"
+      ]
+    },
+    {
+      "term": "Allergy",
+      "definition": "A damaging immune response by the body to a substance, especially a particular food, pollen, fur, or dust, to which it has become hypersensitive.",
+      "pronunciation": "AL-er-jee",
+      "category": "Immunology, Allergy & Immunology",
+      "example": "She has a severe peanut allergy and must carry an EpiPen.",
+      "relatedTerms": [
+        "Allergen",
+        "Anaphylaxis",
+        "Antihistamine",
+        "Immune system",
+        "Hypersensitivity"
+      ],
+      "references": [
+        "American Academy of Allergy, Asthma & Immunology (AAAAI)",
+        "National Institute of Allergy and Infectious Diseases (NIAID)"
+      ]
+    },
+    {
+      "term": "Appendicitis",
+      "definition": "A serious medical condition in which the appendix becomes inflamed and painful.",
+      "pronunciation": "uh-pen-duh-SY-tis",
+      "category": "Gastroenterology, General Surgery",
+      "example": "Symptoms of appendicitis often include sudden pain that begins on the right side of the lower abdomen.",
+      "relatedTerms": [
+        "Appendix",
+        "Inflammation",
+        "Peritonitis",
+        "Appendectomy"
+      ],
+      "references": [
+        "American College of Surgeons",
+        "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)"
+      ]
+    }
+  ],
+  "B": [
+    {
+      "term": "Bacteria",
+      "definition": "Single-celled microorganisms that can exist either as independent (free-living) organisms or as parasites (dependent on another organism for life). They are one of the earliest known life forms and are found everywhere. Some are beneficial, while others can cause disease.",
+      "pronunciation": "bak-TEER-ee-uh",
+      "category": "Microbiology",
+      "example": "Antibiotics are often prescribed to treat infections caused by harmful bacteria.",
+      "relatedTerms": [
+        "Virus",
+        "Fungi",
+        "Pathogen",
+        "Antibiotic"
+      ],
+      "references": [
+        "CDC",
+        "WHO"
+      ]
+    },
+    {
+      "term": "Biopsy",
+      "definition": "The removal of a small piece of tissue from the body for microscopic examination to diagnose a disease, especially cancer.",
+      "pronunciation": "BY-op-see",
+      "category": "Pathology, Diagnostic Procedure",
+      "example": "The doctor recommended a biopsy of the suspicious mole to determine if it was cancerous.",
+      "relatedTerms": [
+        "Pathology",
+        "Histology",
+        "Excision",
+        "Diagnosis"
+      ],
+      "references": [
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Bradycardia",
+      "definition": "A slower than normal heart rate, typically defined as fewer than 60 beats per minute in adults.",
+      "pronunciation": "brad-ee-KAR-dee-uh",
+      "category": "Cardiology",
+      "example": "An athlete might naturally have bradycardia, but in others, it could indicate an underlying heart condition.",
+      "relatedTerms": [
+        "Tachycardia",
+        "Arrhythmia",
+        "Heart Rate",
+        "Electrocardiogram (ECG)"
+      ],
+      "references": [
+        "American Heart Association"
+      ]
+    },
+    {
+      "term": "Bronchitis",
+      "definition": "Inflammation of the lining of the bronchial tubes, which carry air to and from the lungs. It can be acute or chronic.",
+      "pronunciation": "brong-KY-tis",
+      "category": "Pulmonology, Respiratory Disease",
+      "example": "Smoking is a common cause of chronic bronchitis.",
+      "relatedTerms": [
+        "Lungs",
+        "Trachea",
+        "Asthma",
+        "Pneumonia",
+        "Cough"
+      ],
+      "references": [
+        "National Heart, Lung, and Blood Institute (NHLBI)"
+      ]
+    },
+    {
+      "term": "Benign",
+      "definition": "Not cancerous; not malignant. A benign tumor does not invade surrounding tissue or spread to other parts of the body.",
+      "pronunciation": "beh-NINE",
+      "category": "Oncology, Pathology",
+      "example": "Fortunately, the growth was benign and did not require further treatment.",
+      "relatedTerms": [
+        "Malignant",
+        "Tumor",
+        "Cancer",
+        "Metastasis",
+        "Biopsy"
+      ],
+      "references": [
+        "National Cancer Institute (NCI)"
+      ]
+    },
+    {
+      "term": "Blood Pressure",
+      "definition": "The pressure of circulating blood against the walls of blood vessels. It is usually expressed as a ratio of systolic pressure (when the heart beats) over diastolic pressure (when the heart rests between beats).",
+      "pronunciation": "bluhd PRESH-er",
+      "category": "Cardiology, Physiology",
+      "example": "Regular monitoring of blood pressure is crucial for managing hypertension.",
+      "relatedTerms": [
+        "Hypertension",
+        "Hypotension",
+        "Systolic",
+        "Diastolic",
+        "Sphygmomanometer"
+      ],
+      "references": [
+        "American Heart Association"
+      ]
+    },
+    {
+      "term": "Bilirubin",
+      "definition": "A yellowish pigment that is made during the normal breakdown of red blood cells. Bilirubin passes through the liver and is excreted from the body. High levels can indicate liver disease or excessive red blood cell destruction.",
+      "pronunciation": "bil-ih-ROO-bin",
+      "category": "Hematology, Gastroenterology",
+      "example": "Elevated bilirubin levels can cause jaundice, a yellowing of the skin and eyes.",
+      "relatedTerms": [
+        "Jaundice",
+        "Liver",
+        "Red Blood Cells",
+        "Hemolysis"
+      ],
+      "references": [
+        "National Institutes of Health (NIH)"
+      ]
+    }
+  ],
+  "C": [
+    {
+      "term": "Carcinoma",
+      "definition": "A type of cancer that starts in cells that make up the skin or the tissue lining organs, such as the liver or kidneys. Carcinomas are one of the most common types of cancer.",
+      "pronunciation": "kar-sih-NOH-muh",
+      "category": "Oncology",
+      "example": "Basal cell carcinoma is a common type of skin cancer.",
+      "relatedTerms": [
+        "Cancer",
+        "Sarcoma",
+        "Melanoma",
+        "Oncology"
+      ],
+      "references": [
+        "National Cancer Institute (NCI)",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Cardiology",
+      "definition": "The branch of medicine dealing with the heart and its diseases.",
+      "pronunciation": "kar-dee-OL-uh-jee",
+      "category": "Medical Specialty",
+      "example": "A patient with chest pain was referred to a specialist in cardiology.",
+      "relatedTerms": [
+        "Cardiologist",
+        "Heart",
+        "Cardiovascular",
+        "Angina"
+      ],
+      "references": [
+        "American Heart Association (AHA)",
+        "World Health Organization (WHO)"
+      ]
+    },
+    {
+      "term": "Cataract",
+      "definition": "A clouding of the natural lens inside the eye, which lies behind the iris and the pupil. It is the most common cause of vision loss in people over age 40 and is the principal cause of blindness in the world.",
+      "pronunciation": "KAT-uh-rakt",
+      "category": "Ophthalmology",
+      "example": "Many elderly individuals develop cataracts, which can be surgically removed to restore vision.",
+      "relatedTerms": [
+        "Lens",
+        "Glaucoma",
+        "Ophthalmologist",
+        "Vision"
+      ],
+      "references": [
+        "American Academy of Ophthalmology",
+        "National Eye Institute (NEI)"
+      ]
+    },
+    {
+      "term": "Cerebellum",
+      "definition": "A major part of the brain, located at the back of the skull, whose function is to coordinate and regulate muscular activity.",
+      "pronunciation": "ser-uh-BEL-uhm",
+      "category": "Anatomy",
+      "example": "Damage to the cerebellum can lead to problems with balance and coordination.",
+      "relatedTerms": [
+        "Brain",
+        "Cerebrum",
+        "Brainstem",
+        "Neurology"
+      ],
+      "references": [
+        "National Institute of Neurological Disorders and Stroke (NINDS)",
+        "Gray's Anatomy"
+      ]
+    },
+    {
+      "term": "Chemotherapy",
+      "definition": "A type of cancer treatment that uses one or more anti-cancer drugs (chemotherapeutic agents) as part of a standardized chemotherapy regimen. Chemotherapy may be given with a curative intent, or it may aim to prolong life or to reduce symptoms (palliative chemotherapy).",
+      "pronunciation": "kee-moh-THER-uh-pee",
+      "category": "Oncology",
+      "example": "After surgery, the patient underwent chemotherapy to eliminate any remaining cancer cells.",
+      "relatedTerms": [
+        "Radiation therapy",
+        "Immunotherapy",
+        "Targeted therapy",
+        "Oncologist"
+      ],
+      "references": [
+        "National Cancer Institute (NCI)",
+        "American Cancer Society (ACS)"
+      ]
+    }
+  ],
+  "D": [
+    {
+      "term": "Diabetes Mellitus",
+      "definition": "A chronic metabolic disease characterized by high blood sugar levels resulting from defects in insulin secretion, insulin action, or both.",
+      "pronunciation": "dy-uh-BEE-teez MEL-uh-tus",
+      "category": "Endocrinology",
+      "example": "Type 2 diabetes mellitus is often managed with diet, exercise, and oral medications.",
+      "relatedTerms": [
+        "Insulin",
+        "Hyperglycemia",
+        "Glycated Hemoglobin (HbA1c)",
+        "Diabetic Ketoacidosis"
+      ],
+      "references": [
+        "World Health Organization (WHO)",
+        "American Diabetes Association (ADA)"
+      ]
+    },
+    {
+      "term": "Dermatitis",
+      "definition": "Inflammation of the skin, characterized by redness, itching, and often a rash.",
+      "pronunciation": "der-muh-TY-tis",
+      "category": "Dermatology",
+      "example": "Contact dermatitis can occur when the skin comes into contact with an allergen or irritant.",
+      "relatedTerms": [
+        "Eczema",
+        "Psoriasis",
+        "Urticaria",
+        "Inflammation"
+      ],
+      "references": [
+        "American Academy of Dermatology (AAD)",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Diagnosis",
+      "definition": "The identification of the nature of an illness or other problem by examination of the symptoms and signs.",
+      "pronunciation": "dy-ag-NOH-sis",
+      "category": "General Medicine",
+      "example": "A definitive diagnosis was made after reviewing the patient's lab results and imaging scans.",
+      "relatedTerms": [
+        "Prognosis",
+        "Symptom",
+        "Sign",
+        "Differential Diagnosis"
+      ],
+      "references": [
+        "Merriam-Webster Medical Dictionary"
+      ]
+    },
+    {
+      "term": "Diarrhea",
+      "definition": "A condition in which stools are discharged frequently and in a liquid form.",
+      "pronunciation": "dy-uh-REE-uh",
+      "category": "Gastroenterology",
+      "example": "Acute diarrhea is often caused by viral or bacterial infections.",
+      "relatedTerms": [
+        "Constipation",
+        "Dysentery",
+        "Dehydration",
+        "Gastroenteritis"
+      ],
+      "references": [
+        "Centers for Disease Control and Prevention (CDC)",
+        "National Institutes of Health (NIH)"
+      ]
+    },
+    {
+      "term": "Dementia",
+      "definition": "A general term for a decline in mental ability severe enough to interfere with daily life, often characterized by memory loss, language problems, and impaired problem-solving.",
+      "pronunciation": "dih-MEN-shuh",
+      "category": "Neurology",
+      "example": "Alzheimer's disease is the most common cause of dementia.",
+      "relatedTerms": [
+        "Alzheimer's Disease",
+        "Cognitive Impairment",
+        "Neurological Disorder",
+        "Memory Loss"
+      ],
+      "references": [
+        "Alzheimer's Association",
+        "National Institute of Neurological Disorders and Stroke (NINDS)"
+      ]
+    },
+    {
+      "term": "Dysphagia",
+      "definition": "Difficulty or discomfort in swallowing, which can be a symptom of various medical conditions.",
+      "pronunciation": "dis-FAY-jee-uh",
+      "category": "Gastroenterology",
+      "example": "The patient reported dysphagia, making it difficult to eat solid foods.",
+      "relatedTerms": [
+        "Odynophagia",
+        "Aspiration",
+        "Esophageal Stricture",
+        "GERD"
+      ],
+      "references": [
+        "American Speech-Language-Hearing Association (ASHA)",
+        "National Institute of Deafness and Other Communication Disorders (NIDCD)"
+      ]
+    },
+    {
+      "term": "Dyspnea",
+      "definition": "Difficult or labored breathing; shortness of breath.",
+      "pronunciation": "disp-NEE-uh",
+      "category": "Pulmonology",
+      "example": "The patient experienced dyspnea upon exertion, indicating a potential respiratory issue.",
+      "relatedTerms": [
+        "Tachypnea",
+        "Bradypnea",
+        "Apnea",
+        "Hypoxia"
+      ],
+      "references": [
+        "American Lung Association",
+        "National Heart, Lung, and Blood Institute (NHLBI)"
+      ]
+    }
+  ],
+  "E": [
+    {
+      "term": "Eczema",
+      "definition": "A condition that makes your skin red and itchy. It's common in children but can occur at any age. Atopic dermatitis is the most common type of eczema.",
+      "pronunciation": "EK-zuh-muh",
+      "category": "Dermatology",
+      "example": "The patient presented with a flare-up of eczema on their arms and legs, characterized by dry, red, and intensely itchy patches.",
+      "relatedTerms": [
+        "Dermatitis",
+        "Atopic dermatitis",
+        "Psoriasis",
+        "Allergy"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "American Academy of Dermatology"
+      ]
+    },
+    {
+      "term": "Edema",
+      "definition": "Swelling caused by excess fluid trapped in your body's tissues. It can affect any part of the body, but it's most commonly seen in the arms, hands, legs, ankles, and feet.",
+      "pronunciation": "uh-DEE-muh",
+      "category": "General Medicine, Cardiology, Nephrology",
+      "example": "Peripheral edema in the lower extremities can be a symptom of congestive heart failure or kidney disease.",
+      "relatedTerms": [
+        "Swelling",
+        "Fluid retention",
+        "Lymphedema",
+        "Ascites"
+      ],
+      "references": [
+        "National Heart, Lung, and Blood Institute (NHLBI)",
+        "Cleveland Clinic"
+      ]
+    },
+    {
+      "term": "Embolism",
+      "definition": "The sudden blocking of an artery by an embolus, which is a piece of material (such as a blood clot, fat globule, or air bubble) that has broken off from another site in the body and been carried to the artery by the bloodstream.",
+      "pronunciation": "EM-buh-liz-um",
+      "category": "Cardiology, Vascular Surgery",
+      "example": "A pulmonary embolism occurs when a blood clot travels to the lungs, blocking blood flow and potentially causing life-threatening complications.",
+      "relatedTerms": [
+        "Thrombosis",
+        "Thrombus",
+        "Pulmonary embolism",
+        "Stroke"
+      ],
+      "references": [
+        "American Heart Association",
+        "MedlinePlus"
+      ]
+    },
+    {
+      "term": "Encephalitis",
+      "definition": "Inflammation of the brain, most commonly caused by a viral infection. It can lead to symptoms like fever, headache, confusion, and seizures.",
+      "pronunciation": "en-sef-uh-LAI-tis",
+      "category": "Neurology, Infectious Disease",
+      "example": "The child was hospitalized with severe headache and altered mental status, and diagnostic tests confirmed a diagnosis of viral encephalitis.",
+      "relatedTerms": [
+        "Meningitis",
+        "Myelitis",
+        "Neurological disorder",
+        "Viral infection"
+      ],
+      "references": [
+        "National Institute of Neurological Disorders and Stroke (NINDS)",
+        "World Health Organization (WHO)"
+      ]
+    },
+    {
+      "term": "Endoscopy",
+      "definition": "A non-surgical procedure used to examine a person's digestive tract. Using an endoscope, a flexible tube with a light and camera attached to it, a doctor can view images of the digestive tract on a color TV monitor.",
+      "pronunciation": "en-DOS-kuh-pee",
+      "category": "Gastroenterology, Diagnostic Procedure",
+      "example": "During the upper endoscopy, the gastroenterologist identified an ulcer in the patient's stomach lining.",
+      "relatedTerms": [
+        "Colonoscopy",
+        "Gastroscopy",
+        "Biopsy",
+        "Diagnostic imaging"
+      ],
+      "references": [
+        "American Society for Gastrointestinal Endoscopy (ASGE)",
+        "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)"
+      ]
+    }
+  ],
+  "F": [
+    {
+      "term": "Fever",
+      "definition": "An abnormally high body temperature, usually above 100.4°F (38°C), often a sign of infection or inflammation.",
+      "pronunciation": "/ˈfiːvər/",
+      "category": "Symptom",
+      "example": "The patient presented with a high fever and body aches, indicating a possible viral infection.",
+      "relatedTerms": [
+        "Hyperthermia",
+        "Pyrexia",
+        "Infection",
+        "Inflammation",
+        "Antipyretic"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "World Health Organization (WHO)"
+      ]
+    },
+    {
+      "term": "Fracture",
+      "definition": "A break in the continuity of a bone.",
+      "pronunciation": "/ˈfræktʃər/",
+      "category": "Injury",
+      "example": "He sustained a compound fracture of the tibia during the accident, requiring immediate surgical intervention.",
+      "relatedTerms": [
+        "Bone",
+        "Osteoporosis",
+        "Dislocation",
+        "Sprain",
+        "Casting"
+      ],
+      "references": [
+        "American Academy of Orthopaedic Surgeons",
+        "National Institutes of Health (NIH)"
+      ]
+    },
+    {
+      "term": "Fibrillation",
+      "definition": "A rapid, irregular, and unsynchronized contraction of muscle fibers, especially of the heart.",
+      "pronunciation": "/ˌfɪbrɪˈleɪʃən/",
+      "category": "Cardiology",
+      "example": "Atrial fibrillation is a common type of arrhythmia that can increase the risk of stroke.",
+      "relatedTerms": [
+        "Arrhythmia",
+        "Atrial Fibrillation",
+        "Ventricular Fibrillation",
+        "Tachycardia",
+        "Defibrillation"
+      ],
+      "references": [
+        "American Heart Association (AHA)",
+        "National Heart, Lung, and Blood Institute (NHLBI)"
+      ]
+    },
+    {
+      "term": "Fistula",
+      "definition": "An abnormal connection between two hollow spaces (e.g., blood vessels, intestines, or other hollow organs) or between a hollow space and the exterior of the body.",
+      "pronunciation": "/ˈfɪstʃʊlə/",
+      "category": "Pathology",
+      "example": "A rectovaginal fistula can cause significant discomfort and infection, often requiring surgical repair.",
+      "relatedTerms": [
+        "Abscess",
+        "Sinus tract",
+        "Crohn's disease",
+        "Anorectal fistula"
+      ],
+      "references": [
+        "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+        "Cleveland Clinic"
+      ]
+    },
+    {
+      "term": "Fascia",
+      "definition": "A band or sheet of connective tissue, primarily collagen, beneath the skin that attaches, stabilizes, encloses, and separates muscles and other internal organs.",
+      "pronunciation": "/ˈfæʃiə/",
+      "category": "Anatomy",
+      "example": "Plantar fasciitis is an inflammation of the thick band of tissue (fascia) that runs across the bottom of your foot.",
+      "relatedTerms": [
+        "Connective tissue",
+        "Muscle",
+        "Ligament",
+        "Tendon",
+        "Myofascial"
+      ],
+      "references": [
+        "Gray's Anatomy",
+        "Anatomy & Physiology textbooks"
+      ]
+    }
+  ],
+  "G": [
+    {
+      "term": "Gastritis",
+      "definition": "Inflammation of the lining of the stomach, often caused by infection, alcohol, stress, or certain medications.",
+      "pronunciation": "gas-TRY-tis",
+      "category": "Gastroenterology",
+      "example": "The patient's persistent abdominal pain and nausea were diagnosed as acute gastritis.",
+      "relatedTerms": [
+        "Peptic Ulcer",
+        "H. pylori",
+        "Dyspepsia",
+        "GERD"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)"
+      ]
+    },
+    {
+      "term": "Glaucoma",
+      "definition": "A group of eye conditions that damage the optic nerve, often caused by abnormally high pressure in the eye. It is a leading cause of blindness for people over 60.",
+      "pronunciation": "glaw-KOH-muh",
+      "category": "Ophthalmology",
+      "example": "Regular eye exams are crucial for early detection of glaucoma to prevent irreversible vision loss.",
+      "relatedTerms": [
+        "Optic Nerve",
+        "Intraocular Pressure",
+        "Cataract",
+        "Retinopathy"
+      ],
+      "references": [
+        "American Academy of Ophthalmology",
+        "National Eye Institute (NEI)"
+      ]
+    },
+    {
+      "term": "Gingivitis",
+      "definition": "A common and mild form of gum disease (periodontal disease) that causes irritation, redness, and swelling of the gingiva (the part of the gum around the base of the teeth).",
+      "pronunciation": "jin-juh-VAI-tis",
+      "category": "Dentistry, Periodontology",
+      "example": "Poor oral hygiene often leads to gingivitis, characterized by bleeding gums during brushing.",
+      "relatedTerms": [
+        "Periodontitis",
+        "Plaque",
+        "Tartar",
+        "Halitosis"
+      ],
+      "references": [
+        "American Dental Association (ADA)",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Gestational Diabetes",
+      "definition": "A type of diabetes that develops during pregnancy in women who have not previously had diabetes. It can cause high blood sugar levels that can affect the pregnancy and the baby's health.",
+      "pronunciation": "jes-TAY-shuh-nul dai-uh-BEE-teez",
+      "category": "Endocrinology, Obstetrics",
+      "example": "Screening for gestational diabetes is typically performed between 24 and 28 weeks of pregnancy.",
+      "relatedTerms": [
+        "Type 2 Diabetes",
+        "Insulin Resistance",
+        "Macrosomia",
+        "Preeclampsia"
+      ],
+      "references": [
+        "American Diabetes Association (ADA)",
+        "American College of Obstetricians and Gynecologists (ACOG)"
+      ]
+    },
+    {
+      "term": "Gonorrhea",
+      "definition": "A sexually transmitted infection (STI) caused by the bacterium Neisseria gonorrhoeae. It can infect the genitals, rectum, and throat.",
+      "pronunciation": "gon-uh-REE-uh",
+      "category": "Infectious Disease, Urology, Gynecology",
+      "example": "Untreated gonorrhea can lead to serious complications, including infertility and pelvic inflammatory disease.",
+      "relatedTerms": [
+        "Chlamydia",
+        "Syphilis",
+        "STI",
+        "Pelvic Inflammatory Disease (PID)"
+      ],
+      "references": [
+        "Centers for Disease Control and Prevention (CDC)",
+        "World Health Organization (WHO)"
+      ]
+    }
+  ],
+  "H": [
+    {
+      "term": "Hematology",
+      "definition": "The branch of medicine concerned with the study of blood, blood-forming organs, and blood diseases.",
+      "pronunciation": "hee-muh-TOL-uh-jee",
+      "category": "Medical Specialty",
+      "example": "A patient with persistent anemia was referred to a hematologist for further evaluation.",
+      "relatedTerms": [
+        "Anemia",
+        "Leukemia",
+        "Thrombosis",
+        "Hemoglobin"
+      ],
+      "references": [
+        "American Society of Hematology",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Hemoglobin",
+      "definition": "A red protein responsible for transporting oxygen in the blood of vertebrates.",
+      "pronunciation": "HEE-muh-gloh-bin",
+      "category": "Protein",
+      "example": "Low hemoglobin levels can indicate anemia and reduce the body's oxygen-carrying capacity.",
+      "relatedTerms": [
+        "Erythrocyte",
+        "Anemia",
+        "Oxygen",
+        "Iron"
+      ],
+      "references": [
+        "National Institutes of Health",
+        "World Health Organization"
+      ]
+    },
+    {
+      "term": "Hypertension",
+      "definition": "Abnormally high blood pressure, a condition in which the force of the blood against the artery walls is too high.",
+      "pronunciation": "hahy-per-TEN-shun",
+      "category": "Cardiovascular Disease",
+      "example": "Regular monitoring of blood pressure and lifestyle changes are crucial for managing hypertension.",
+      "relatedTerms": [
+        "Blood Pressure",
+        "Cardiovascular Disease",
+        "Hypotension",
+        "Diuretic"
+      ],
+      "references": [
+        "American Heart Association",
+        "Centers for Disease Control and Prevention"
+      ]
+    },
+    {
+      "term": "Hysterectomy",
+      "definition": "A surgical operation to remove all or part of the uterus.",
+      "pronunciation": "his-tuh-REK-tuh-mee",
+      "category": "Surgical Procedure",
+      "example": "She underwent a hysterectomy due to severe uterine fibroids and heavy bleeding.",
+      "relatedTerms": [
+        "Uterus",
+        "Oophorectomy",
+        "Salpingectomy",
+        "Fibroids"
+      ],
+      "references": [
+        "American College of Obstetricians and Gynecologists",
+        "National Women's Health Network"
+      ]
+    },
+    {
+      "term": "Hepatitis",
+      "definition": "Inflammation of the liver, often caused by a viral infection, but can also be caused by alcohol, drugs, or autoimmune diseases.",
+      "pronunciation": "hep-uh-TAHY-tis",
+      "category": "Infectious Disease / Liver Disease",
+      "example": "Vaccination can prevent certain types of viral hepatitis, such as Hepatitis B.",
+      "relatedTerms": [
+        "Liver",
+        "Cirrhosis",
+        "Jaundice",
+        "Hepatology"
+      ],
+      "references": [
+        "World Health Organization",
+        "Centers for Disease Control and Prevention"
+      ]
+    }
+  ],
+  "I": [
+    {
+      "term": "Ibuprofen",
+      "definition": "A nonsteroidal anti-inflammatory drug (NSAID) used for pain relief, fever reduction, and anti-inflammatory effects.",
+      "pronunciation": "eye-byoo-PROH-fen",
+      "category": "Pharmacology",
+      "example": "The doctor recommended ibuprofen for the patient's headache and muscle pain.",
+      "relatedTerms": [
+        "NSAID",
+        "Analgesic",
+        "Anti-inflammatory",
+        "Naproxen",
+        "Aspirin"
+      ],
+      "references": [
+        "National Institutes of Health (NIH)",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Immunity",
+      "definition": "The ability of an organism to resist a particular infection or toxin by the action of specific antibodies or sensitized white blood cells.",
+      "pronunciation": "ih-MYOO-nih-tee",
+      "category": "Immunology",
+      "example": "Vaccination helps build active immunity against various diseases.",
+      "relatedTerms": [
+        "Antibody",
+        "Antigen",
+        "Vaccine",
+        "Innate immunity",
+        "Adaptive immunity"
+      ],
+      "references": [
+        "World Health Organization (WHO)",
+        "Centers for Disease Control and Prevention (CDC)"
+      ]
+    },
+    {
+      "term": "Incision",
+      "definition": "A surgical cut made in skin or tissue.",
+      "pronunciation": "in-SIZH-un",
+      "category": "Surgery",
+      "example": "The surgeon made a small incision to remove the appendix.",
+      "relatedTerms": [
+        "Suture",
+        "Scar",
+        "Wound",
+        "Laceration",
+        "Excision"
+      ],
+      "references": [
+        "American College of Surgeons",
+        "Merriam-Webster Medical Dictionary"
+      ]
+    },
+    {
+      "term": "Infection",
+      "definition": "The invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites that are not normally present within the body.",
+      "pronunciation": "in-FEK-shun",
+      "category": "Pathology",
+      "example": "Proper hand hygiene is crucial to prevent the spread of infection.",
+      "relatedTerms": [
+        "Pathogen",
+        "Inflammation",
+        "Sepsis",
+        "Antibiotic",
+        "Virus",
+        "Bacteria"
+      ],
+      "references": [
+        "Infectious Diseases Society of America (IDSA)",
+        "National Institute of Allergy and Infectious Diseases (NIAID)"
+      ]
+    },
+    {
+      "term": "Insulin",
+      "definition": "A hormone produced by the pancreas that regulates the amount of glucose in the blood. It allows cells to absorb glucose for energy or storage.",
+      "pronunciation": "IN-soo-lin",
+      "category": "Endocrinology",
+      "example": "Patients with Type 1 diabetes require daily insulin injections.",
+      "relatedTerms": [
+        "Glucose",
+        "Diabetes",
+        "Pancreas",
+        "Hormone",
+        "Glucagon"
+      ],
+      "references": [
+        "American Diabetes Association (ADA)",
+        "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)"
+      ]
+    },
+    {
+      "term": "Ischemia",
+      "definition": "An inadequate blood supply to an organ or part of the body, especially the heart muscles.",
+      "pronunciation": "is-KEE-mee-uh",
+      "category": "Cardiology",
+      "example": "Myocardial ischemia can lead to chest pain (angina) and heart attack.",
+      "relatedTerms": [
+        "Hypoxia",
+        "Infarction",
+        "Angina",
+        "Atherosclerosis",
+        "Thrombosis"
+      ],
+      "references": [
+        "American Heart Association (AHA)",
+        "National Heart, Lung, and Blood Institute (NHLBI)"
+      ]
+    }
+  ],
+  "J": [
+    {
+      "term": "Jaundice",
+      "definition": "A medical condition with yellowing of the skin or whites of the eyes, arising from excess of the pigment bilirubin and typically caused by obstruction of the bile duct, by liver disease, or by excessive breakdown of red blood cells.",
+      "pronunciation": "JAWN-dis",
+      "category": "Symptom/Condition",
+      "example": "The newborn baby was monitored closely for signs of jaundice.",
+      "relatedTerms": [
+        "Bilirubin",
+        "Icterus",
+        "Hepatitis",
+        "Cirrhosis",
+        "Hemolysis"
+      ],
+      "references": [
+        "Merriam-Webster Medical Dictionary",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Jejunum",
+      "definition": "The middle section of the small intestine, located between the duodenum and the ileum. Its primary function is the absorption of nutrients.",
+      "pronunciation": "juh-JOO-num",
+      "category": "Anatomy",
+      "example": "During the exploratory laparotomy, the surgeon carefully examined the jejunum for any abnormalities.",
+      "relatedTerms": [
+        "Duodenum",
+        "Ileum",
+        "Small Intestine",
+        "Gastrointestinal Tract",
+        "Mesentery"
+      ],
+      "references": [
+        "Gray's Anatomy",
+        "National Cancer Institute Dictionary of Cancer Terms"
+      ]
+    },
+    {
+      "term": "Joint",
+      "definition": "A point at which two or more bones meet, allowing movement (e.g., knee, elbow) or providing stability (e.g., skull sutures).",
+      "pronunciation": "JOINT",
+      "category": "Anatomy",
+      "example": "Osteoarthritis is a common condition characterized by inflammation and degeneration of the cartilage in the joints.",
+      "relatedTerms": [
+        "Articulation",
+        "Cartilage",
+        "Ligament",
+        "Tendon",
+        "Arthritis",
+        "Synovial Joint"
+      ],
+      "references": [
+        "Dorland's Medical Dictionary",
+        "American Academy of Orthopaedic Surgeons"
+      ]
+    },
+    {
+      "term": "Jugular Vein",
+      "definition": "Any of several large veins in the neck, especially the internal and external jugular veins, that drain blood from the head and neck and return it to the heart.",
+      "pronunciation": "JUG-yoo-ler VAYN",
+      "category": "Anatomy/Vascular",
+      "example": "The physician assessed the patient's central venous pressure by observing the distention of the jugular vein.",
+      "relatedTerms": [
+        "Carotid Artery",
+        "Superior Vena Cava",
+        "Venipuncture",
+        "Central Venous Pressure",
+        "Neck Anatomy"
+      ],
+      "references": [
+        "Netter's Atlas of Human Anatomy",
+        "Cleveland Clinic"
+      ]
+    }
+  ],
+  "K": [
+    {
+      "term": "Kaposi's Sarcoma",
+      "definition": "A type of cancer that forms in the lining of blood and lymph vessels. It typically appears as painless lesions on the skin, in the mouth, or on other organs. It is often associated with human herpesvirus 8 (HHV-8) infection and is common in people with weakened immune systems, such as those with HIV/AIDS.",
+      "pronunciation": "KAP-oh-seez sar-KOH-muh",
+      "category": "Oncology, Dermatology, Infectious Disease",
+      "example": "A patient with advanced HIV presented with multiple purplish-red skin lesions, which were biopsied and confirmed to be Kaposi's Sarcoma.",
+      "relatedTerms": [
+        "HIV/AIDS",
+        "HHV-8",
+        "Angiosarcoma",
+        "Lymphoma"
+      ],
+      "references": [
+        "National Cancer Institute",
+        "CDC"
+      ]
+    },
+    {
+      "term": "Karyotype",
+      "definition": "The number and visual appearance of the chromosomes in the cell nuclei of an organism or species. It is used to identify chromosomal abnormalities.",
+      "pronunciation": "KAR-ee-oh-type",
+      "category": "Genetics, Cytogenetics",
+      "example": "A fetal karyotype analysis was performed to screen for chromosomal disorders like Down syndrome.",
+      "relatedTerms": [
+        "Chromosome",
+        "DNA",
+        "Genetics",
+        "Aneuploidy",
+        "Trisomy"
+      ],
+      "references": [
+        "National Human Genome Research Institute",
+        "Genetics Home Reference"
+      ]
+    },
+    {
+      "term": "Keratin",
+      "definition": "A fibrous structural protein that is the key structural material making up the outer layer of human skin. It is also the main structural component of hair and nails.",
+      "pronunciation": "KER-uh-tin",
+      "category": "Dermatology, Biochemistry, Histology",
+      "example": "The outer layer of the epidermis is primarily composed of keratinocytes, which produce keratin to provide a protective barrier.",
+      "relatedTerms": [
+        "Epidermis",
+        "Hair",
+        "Nails",
+        "Protein",
+        "Keratinocyte"
+      ],
+      "references": [
+        "American Academy of Dermatology",
+        "Biology LibreTexts"
+      ]
+    },
+    {
+      "term": "Ketosis",
+      "definition": "A metabolic state characterized by elevated levels of ketone bodies in the blood or urine. It occurs when the body primarily burns fat for energy due to a lack of available carbohydrates.",
+      "pronunciation": "kee-TOH-sis",
+      "category": "Metabolism, Endocrinology",
+      "example": "Individuals following a ketogenic diet aim to achieve a state of nutritional ketosis to promote fat burning.",
+      "relatedTerms": [
+        "Ketone bodies",
+        "Ketoacidosis",
+        "Diabetes",
+        "Metabolism",
+        "Ketogenic diet"
+      ],
+      "references": [
+        "American Diabetes Association",
+        "Harvard Health Publishing"
+      ]
+    },
+    {
+      "term": "Kidney",
+      "definition": "One of a pair of bean-shaped organs located on either side of the spine, just below the rib cage and behind the belly. They filter blood, remove waste products, maintain fluid and electrolyte balance, and produce hormones.",
+      "pronunciation": "KID-nee",
+      "category": "Nephrology, Anatomy, Physiology",
+      "example": "Chronic kidney disease can lead to a buildup of waste products in the body, requiring dialysis or a kidney transplant.",
+      "relatedTerms": [
+        "Nephron",
+        "Ureter",
+        "Bladder",
+        "Dialysis",
+        "Renal failure",
+        "Urine"
+      ],
+      "references": [
+        "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+        "Anatomy & Physiology OpenStax"
+      ]
+    }
+  ],
+  "L": [
+    {
+      "term": "Laparoscopy",
+      "definition": "A minimally invasive surgical procedure that involves making small incisions in the abdomen or pelvis through which a camera (laparoscope) and surgical instruments are inserted to view organs or perform surgery.",
+      "pronunciation": "lap-uh-ROS-kuh-pee",
+      "category": "Surgical Procedure",
+      "example": "The patient underwent a diagnostic laparoscopy to investigate the cause of abdominal pain.",
+      "relatedTerms": [
+        "Endoscopy",
+        "Minimally Invasive Surgery",
+        "Cholecystectomy"
+      ],
+      "references": [
+        "American College of Surgeons",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Laryngitis",
+      "definition": "Inflammation of the larynx (voice box), often resulting in hoarseness or loss of voice.",
+      "pronunciation": "lar-in-JYE-tis",
+      "category": "Condition/Inflammation",
+      "example": "After shouting at the concert, she developed acute laryngitis and could barely speak.",
+      "relatedTerms": [
+        "Pharyngitis",
+        "Bronchitis",
+        "Hoarseness"
+      ],
+      "references": [
+        "National Institute on Deafness and Other Communication Disorders (NIDCD)",
+        "World Health Organization (WHO)"
+      ]
+    },
+    {
+      "term": "Leukemia",
+      "definition": "A type of cancer that affects the blood and bone marrow, characterized by the overproduction of abnormal white blood cells.",
+      "pronunciation": "loo-KEE-mee-uh",
+      "category": "Cancer/Hematology",
+      "example": "Childhood leukemia is one of the most common cancers in children, but survival rates have significantly improved.",
+      "relatedTerms": [
+        "Lymphoma",
+        "Myeloma",
+        "Chemotherapy",
+        "Bone Marrow Transplant"
+      ],
+      "references": [
+        "National Cancer Institute (NCI)",
+        "American Cancer Society (ACS)"
+      ]
+    },
+    {
+      "term": "Lupus",
+      "definition": "A chronic autoimmune disease that can affect various parts of the body, including the skin, joints, kidneys, heart, lungs, and brain. Systemic lupus erythematosus (SLE) is the most common form.",
+      "pronunciation": "LOO-pus",
+      "category": "Autoimmune Disease",
+      "example": "Her rheumatologist diagnosed her with lupus after she presented with joint pain, fatigue, and a butterfly rash.",
+      "relatedTerms": [
+        "Autoimmune Disease",
+        "Rheumatoid Arthritis",
+        "Scleroderma"
+      ],
+      "references": [
+        "Lupus Foundation of America",
+        "National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS)"
+      ]
+    },
+    {
+      "term": "Lymphoma",
+      "definition": "A type of cancer that begins in infection-fighting cells of the immune system, called lymphocytes. These cells are in the lymph nodes, spleen, thymus, bone marrow, and other parts of the body.",
+      "pronunciation": "lim-FOH-muh",
+      "category": "Cancer/Hematology",
+      "example": "He underwent radiation therapy for his Hodgkin lymphoma, which was detected early.",
+      "relatedTerms": [
+        "Leukemia",
+        "Myeloma",
+        "Hodgkin Lymphoma",
+        "Non-Hodgkin Lymphoma"
+      ],
+      "references": [
+        "Lymphoma Research Foundation",
+        "National Cancer Institute (NCI)"
+      ]
+    },
+    {
+      "term": "Laxative",
+      "definition": "A substance that loosens stools and increases bowel movements, used to treat constipation.",
+      "pronunciation": "LAK-suh-tiv",
+      "category": "Medication/Pharmacology",
+      "example": "The doctor recommended a mild laxative to help with the patient's occasional constipation.",
+      "relatedTerms": [
+        "Constipation",
+        "Stool Softener",
+        "Purgative"
+      ],
+      "references": [
+        "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+        "FDA"
+      ]
+    }
+  ],
+  "M": [
+    {
+      "term": "Malignant",
+      "definition": "Tending to invade normal tissue and recur after removal; cancerous. Often used to describe a tumor that is capable of spreading to other parts of the body (metastasis).",
+      "pronunciation": "muh-LIG-nuhnt",
+      "category": "Oncology, Pathology",
+      "example": "The biopsy confirmed a malignant tumor in the patient's lung.",
+      "relatedTerms": [
+        "Benign",
+        "Cancer",
+        "Metastasis",
+        "Oncology"
+      ],
+      "references": [
+        "National Cancer Institute",
+        "Merriam-Webster Medical Dictionary"
+      ]
+    },
+    {
+      "term": "Metastasis",
+      "definition": "The spread of cancer cells from the place where they first formed to another part of the body.",
+      "pronunciation": "meh-TAS-tuh-sis",
+      "category": "Oncology",
+      "example": "The doctor explained that the cancer had shown signs of metastasis to the liver.",
+      "relatedTerms": [
+        "Malignant",
+        "Primary tumor",
+        "Secondary tumor",
+        "Oncology"
+      ],
+      "references": [
+        "National Cancer Institute",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Myocardial Infarction",
+      "definition": "Also known as a heart attack, it occurs when blood flow to a part of the heart is blocked for a long enough time that part of the heart muscle is damaged or dies.",
+      "pronunciation": "my-oh-KAR-dee-uhl in-FARK-shun",
+      "category": "Cardiology",
+      "example": "Symptoms of a myocardial infarction include chest pain, shortness of breath, and pain radiating to the arm.",
+      "relatedTerms": [
+        "Angina",
+        "Coronary Artery Disease",
+        "Cardiovascular",
+        "Ischemia"
+      ],
+      "references": [
+        "American Heart Association",
+        "World Health Organization"
+      ]
+    },
+    {
+      "term": "MRI",
+      "definition": "Magnetic Resonance Imaging. A medical imaging technique used in radiology to form pictures of the anatomy and the physiological processes of the body in both health and disease.",
+      "pronunciation": "EM-ar-EYE",
+      "category": "Radiology, Diagnostic Imaging",
+      "example": "The patient underwent an MRI of the brain to check for abnormalities.",
+      "relatedTerms": [
+        "CT scan",
+        "X-ray",
+        "Ultrasound",
+        "Radiology"
+      ],
+      "references": [
+        "Radiological Society of North America",
+        "National Institute of Biomedical Imaging and Bioengineering"
+      ]
+    },
+    {
+      "term": "Meningitis",
+      "definition": "Inflammation of the meninges, the protective membranes that surround the brain and spinal cord. It can be caused by bacterial, viral, or fungal infections.",
+      "pronunciation": "men-in-JYE-tis",
+      "category": "Neurology, Infectious Disease",
+      "example": "Vaccination can help prevent certain types of bacterial meningitis.",
+      "relatedTerms": [
+        "Encephalitis",
+        "Spinal cord",
+        "Brain",
+        "Neurology"
+      ],
+      "references": [
+        "Centers for Disease Control and Prevention",
+        "World Health Organization"
+      ]
+    }
+  ],
+  "N": [
+    {
+      "term": "Nephrology",
+      "definition": "The branch of medicine concerned with the study of the kidneys, their functions, and diseases.",
+      "pronunciation": "neh-FROL-uh-jee",
+      "category": "Medical Specialty",
+      "example": "A patient with chronic kidney disease was referred to a nephrology specialist for treatment.",
+      "relatedTerms": [
+        "Kidney",
+        "Renal",
+        "Dialysis",
+        "Urology",
+        "Glomerulonephritis"
+      ],
+      "references": [
+        "American Society of Nephrology",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Neurology",
+      "definition": "The branch of medicine dealing with the anatomy, functions, and organic disorders of the nervous system.",
+      "pronunciation": "noo-ROL-uh-jee",
+      "category": "Medical Specialty",
+      "example": "Symptoms like persistent headaches and seizures often warrant a consultation with a neurology expert.",
+      "relatedTerms": [
+        "Brain",
+        "Spinal Cord",
+        "Nerve",
+        "Neuroscience",
+        "Epilepsy",
+        "Stroke"
+      ],
+      "references": [
+        "American Academy of Neurology",
+        "World Federation of Neurology"
+      ]
+    },
+    {
+      "term": "Neoplasm",
+      "definition": "An abnormal mass of tissue, the growth of which exceeds and is uncoordinated with that of the normal tissues and persists in the same excessive manner after cessation of the stimuli which evoked the change.",
+      "pronunciation": "NEE-oh-plaz-um",
+      "category": "Pathology/Oncology",
+      "example": "Biopsy results confirmed the presence of a benign neoplasm in the patient's lung.",
+      "relatedTerms": [
+        "Tumor",
+        "Cancer",
+        "Oncology",
+        "Malignant",
+        "Benign",
+        "Metastasis"
+      ],
+      "references": [
+        "National Cancer Institute",
+        "World Health Organization"
+      ]
+    },
+    {
+      "term": "Neonatal",
+      "definition": "Pertaining to the first 28 days after birth, especially concerning the care and development of newborns.",
+      "pronunciation": "nee-oh-NAY-tl",
+      "category": "Pediatrics/Obstetrics",
+      "example": "The hospital has a specialized neonatal intensive care unit (NICU) for premature babies.",
+      "relatedTerms": [
+        "Neonate",
+        "Infant",
+        "Pediatrics",
+        "Obstetrics",
+        "Perinatal"
+      ],
+      "references": [
+        "American Academy of Pediatrics",
+        "WHO Guidelines for Neonatal Care"
+      ]
+    },
+    {
+      "term": "Nystagmus",
+      "definition": "A condition of involuntary (or voluntary, in rare cases) eye movement, typically rapid and repetitive, which can be horizontal, vertical, or rotatory.",
+      "pronunciation": "nis-TAG-mus",
+      "category": "Ophthalmology/Neurology",
+      "example": "The patient's nystagmus was observed during the neurological examination, suggesting a possible inner ear or brainstem issue.",
+      "relatedTerms": [
+        "Vertigo",
+        "Dizziness",
+        "Ophthalmology",
+        "Vestibular system",
+        "Strabismus"
+      ],
+      "references": [
+        "American Academy of Ophthalmology",
+        "National Eye Institute"
+      ]
+    },
+    {
+      "term": "Nausea",
+      "definition": "A sensation of unease and discomfort in the stomach with an urge to vomit.",
+      "pronunciation": "NAW-zee-uh",
+      "category": "Symptom",
+      "example": "After taking the medication, the patient experienced severe nausea.",
+      "relatedTerms": [
+        "Vomiting",
+        "Emesis",
+        "Indigestion",
+        "Motion Sickness"
+      ],
+      "references": [
+        "National Institutes of Health",
+        "Merck Manual"
+      ]
+    },
+    {
+      "term": "Necrosis",
+      "definition": "The death of most or all of the cells in an organ or tissue due to disease, injury, or failure of the blood supply.",
+      "pronunciation": "neh-KROH-sis",
+      "category": "Pathology",
+      "example": "The severe frostbite led to necrosis of the affected tissues, requiring surgical debridement.",
+      "relatedTerms": [
+        "Apoptosis",
+        "Gangrene",
+        "Infarction",
+        "Ischemia"
+      ],
+      "references": [
+        "National Library of Medicine",
+        "Robbins Basic Pathology"
+      ]
+    }
+  ],
+  "O": [
+    {
+      "term": "Obesity",
+      "definition": "A complex disease involving an excessive amount of body fat. Obesity isn't just a cosmetic concern. It's a medical problem that increases your risk of other diseases and health problems, such as heart disease, diabetes, high blood pressure and certain cancers.",
+      "pronunciation": "oh-BEE-sih-tee",
+      "category": "Metabolic, Endocrine",
+      "example": "The patient was diagnosed with morbid obesity and advised to consider bariatric surgery.",
+      "relatedTerms": [
+        "BMI",
+        "Metabolic Syndrome",
+        "Bariatric Surgery",
+        "Diabetes Mellitus Type 2"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "World Health Organization (WHO)"
+      ]
+    },
+    {
+      "term": "Obstetrics",
+      "definition": "The branch of medicine and surgery concerned with childbirth and the care of women during the period of pregnancy, childbirth, and the immediate postnatal period.",
+      "pronunciation": "ob-STET-riks",
+      "category": "Specialty, Gynecology",
+      "example": "Dr. Smith specializes in obstetrics and gynecology, providing comprehensive care for women.",
+      "relatedTerms": [
+        "Gynecology",
+        "Perinatology",
+        "Midwifery",
+        "Pregnancy",
+        "Childbirth"
+      ],
+      "references": [
+        "American College of Obstetricians and Gynecologists (ACOG)",
+        "Merriam-Webster Medical Dictionary"
+      ]
+    },
+    {
+      "term": "Occlusion",
+      "definition": "The blockage or closing of a blood vessel or hollow organ. In dentistry, it refers to the way the upper and lower teeth meet when the mouth is closed.",
+      "pronunciation": "oh-KLOO-zhun",
+      "category": "Cardiovascular, Dentistry, General Medicine",
+      "example": "A coronary artery occlusion can lead to a myocardial infarction.",
+      "relatedTerms": [
+        "Thrombosis",
+        "Embolism",
+        "Stenosis",
+        "Ischemia",
+        "Malocclusion"
+      ],
+      "references": [
+        "National Cancer Institute (NCI) Dictionary of Cancer Terms",
+        "American Dental Association (ADA)"
+      ]
+    },
+    {
+      "term": "Ophthalmology",
+      "definition": "The branch of medicine concerned with the study and treatment of disorders and diseases of the eye.",
+      "pronunciation": "off-thal-MOL-uh-jee",
+      "category": "Specialty, Sensory",
+      "example": "After experiencing blurred vision, the patient was referred to an ophthalmologist for a comprehensive eye exam.",
+      "relatedTerms": [
+        "Optometry",
+        "Retina",
+        "Glaucoma",
+        "Cataract",
+        "Cornea"
+      ],
+      "references": [
+        "American Academy of Ophthalmology (AAO)",
+        "MedlinePlus"
+      ]
+    },
+    {
+      "term": "Opioid",
+      "definition": "A class of drugs that are naturally found in the opium poppy plant or are synthetic or semi-synthetic compounds that interact with opioid receptors in the brain and body to produce a variety of effects, including pain relief. They can be highly addictive.",
+      "pronunciation": "OH-pee-oid",
+      "category": "Pharmacology, Pain Management",
+      "example": "The doctor prescribed a short course of opioids for severe post-operative pain, emphasizing the risk of dependence.",
+      "relatedTerms": [
+        "Analgesic",
+        "Narcotic",
+        "Endorphin",
+        "Addiction",
+        "Fentanyl",
+        "Morphine"
+      ],
+      "references": [
+        "National Institute on Drug Abuse (NIDA)",
+        "Centers for Disease Control and Prevention (CDC)"
+      ]
+    },
+    {
+      "term": "Osteoporosis",
+      "definition": "A medical condition in which the bones become brittle and fragile from loss of tissue, typically as a result of hormonal changes, or deficiency of calcium or vitamin D.",
+      "pronunciation": "os-tee-oh-puh-ROH-sis",
+      "category": "Musculoskeletal, Endocrine",
+      "example": "Elderly women are at a higher risk of developing osteoporosis, which can lead to fractures from minor falls.",
+      "relatedTerms": [
+        "Osteopenia",
+        "Bone Density",
+        "Fracture",
+        "Calcium",
+        "Vitamin D"
+      ],
+      "references": [
+        "National Osteoporosis Foundation (NOF)",
+        "National Institutes of Health (NIH)"
+      ]
+    }
+  ],
+  "P": [
+    {
+      "term": "Pain",
+      "definition": "An unpleasant sensory and emotional experience associated with actual or potential tissue damage, or described in terms of such damage.",
+      "pronunciation": "/peɪn/",
+      "category": "Symptom, Sensation",
+      "example": "The patient reported severe abdominal pain.",
+      "relatedTerms": [
+        "Analgesia",
+        "Nociception",
+        "Chronic pain",
+        "Acute pain"
+      ],
+      "references": [
+        "International Association for the Study of Pain (IASP)"
+      ]
+    },
+    {
+      "term": "Pathology",
+      "definition": "The study of the causes and effects of disease or injury. It is also the medical specialty concerned with the diagnosis of disease based on the macroscopic, microscopic, biochemical, immunologic and molecular examination of organs and tissues.",
+      "pronunciation": "/pəˈθɒlədʒi/",
+      "category": "Medical Specialty, Science",
+      "example": "The biopsy was sent to pathology for analysis.",
+      "relatedTerms": [
+        "Histology",
+        "Etiology",
+        "Diagnosis",
+        "Disease"
+      ],
+      "references": [
+        "American Society for Clinical Pathology (ASCP)"
+      ]
+    },
+    {
+      "term": "Pediatrics",
+      "definition": "The branch of medicine dealing with the health and medical care of infants, children, and adolescents from birth up to the age of 18.",
+      "pronunciation": "/ˌpiːdiˈætrɪks/",
+      "category": "Medical Specialty",
+      "example": "She decided to specialize in pediatrics after medical school.",
+      "relatedTerms": [
+        "Neonatology",
+        "Adolescent medicine",
+        "Child health"
+      ],
+      "references": [
+        "American Academy of Pediatrics (AAP)"
+      ]
+    },
+    {
+      "term": "Placebo",
+      "definition": "A substance or treatment with no active therapeutic effect, given to a patient to satisfy their demand for medicine, or used as a control in clinical trials.",
+      "pronunciation": "/pləˈsiːboʊ/",
+      "category": "Pharmacology, Research",
+      "example": "In the double-blind study, half the participants received the active drug and half received a placebo.",
+      "relatedTerms": [
+        "Placebo effect",
+        "Nocebo effect",
+        "Clinical trial"
+      ],
+      "references": [
+        "National Institutes of Health (NIH)"
+      ]
+    },
+    {
+      "term": "Pneumonia",
+      "definition": "An inflammatory condition of the lung affecting primarily the small air sacs known as alveoli. It is typically caused by infection with viruses or bacteria and can lead to symptoms like cough, fever, and difficulty breathing.",
+      "pronunciation": "/njuːˈmoʊniə/",
+      "category": "Disease, Respiratory",
+      "example": "The elderly patient was admitted to the hospital with severe pneumonia.",
+      "relatedTerms": [
+        "Bronchitis",
+        "Influenza",
+        "Respiratory infection",
+        "Alveoli"
+      ],
+      "references": [
+        "World Health Organization (WHO)"
+      ]
+    }
+  ],
+  "Q": [
+    {
+      "term": "Q fever",
+      "definition": "An infectious disease caused by the bacterium Coxiella burnetii, often transmitted to humans from infected animals (cattle, sheep, goats). Symptoms can range from flu-like illness to pneumonia, hepatitis, or chronic endocarditis.",
+      "pronunciation": "kyoo FEE-ver",
+      "category": "Infectious Disease",
+      "example": "The patient presented with a high fever, headache, and muscle aches, and was later diagnosed with Q fever after exposure to livestock.",
+      "relatedTerms": [
+        "Coxiella burnetii",
+        "Zoonosis",
+        "Endocarditis",
+        "Pneumonia"
+      ],
+      "references": [
+        "CDC",
+        "WHO"
+      ]
+    },
+    {
+      "term": "Quadriplegia",
+      "definition": "Paralysis affecting all four limbs (both arms and both legs) and the trunk, often resulting from a spinal cord injury, particularly in the cervical region. Also known as tetraplegia.",
+      "pronunciation": "kwod-ri-PLEE-jee-uh",
+      "category": "Neurology",
+      "example": "Following a severe car accident, the patient sustained a cervical spinal cord injury leading to quadriplegia.",
+      "relatedTerms": [
+        "Paraplegia",
+        "Hemiplegia",
+        "Spinal Cord Injury",
+        "Tetraplegia"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "National Institute of Neurological Disorders and Stroke (NINDS)"
+      ]
+    },
+    {
+      "term": "Quadrant",
+      "definition": "One of four corresponding parts, especially of the abdomen, divided by imaginary lines intersecting at the umbilicus (e.g., right upper quadrant, left lower quadrant).",
+      "pronunciation": "KWOD-runt",
+      "category": "Anatomy",
+      "example": "The physician palpated the patient's right lower quadrant to check for tenderness, suspecting appendicitis.",
+      "relatedTerms": [
+        "Abdominal regions",
+        "Umbilicus",
+        "Epigastric",
+        "Hypogastric"
+      ],
+      "references": [
+        "Gray's Anatomy",
+        "Netter's Atlas of Human Anatomy"
+      ]
+    },
+    {
+      "term": "Quarantine",
+      "definition": "A state, period, or place of isolation in which people or animals that have arrived from elsewhere or been exposed to infectious disease are placed to prevent the spread of illness.",
+      "pronunciation": "KWOR-un-teen",
+      "category": "Public Health",
+      "example": "Individuals exposed to the highly contagious virus were placed in quarantine for 14 days to prevent further spread.",
+      "relatedTerms": [
+        "Isolation",
+        "Epidemiology",
+        "Infection control",
+        "Pandemic"
+      ],
+      "references": [
+        "World Health Organization (WHO)",
+        "Centers for Disease Control and Prevention (CDC)"
+      ]
+    },
+    {
+      "term": "Quickening",
+      "definition": "The stage of pregnancy at which the mother first feels the movements of the fetus. This typically occurs between 16 and 25 weeks of gestation.",
+      "pronunciation": "KWIK-uh-ning",
+      "category": "Obstetrics",
+      "example": "The expectant mother excitedly reported feeling the baby's first movements, a phenomenon known as quickening.",
+      "relatedTerms": [
+        "Gestation",
+        "Fetal movement",
+        "Pregnancy",
+        "Viability"
+      ],
+      "references": [
+        "American College of Obstetricians and Gynecologists (ACOG)",
+        "UpToDate"
+      ]
+    }
+  ],
+  "R": [
+    {
+      "term": "Radiology",
+      "definition": "The medical discipline that uses medical imaging to diagnose and treat diseases seen within the body.",
+      "pronunciation": "ray-dee-OL-uh-jee",
+      "category": "Medical Specialty, Imaging",
+      "example": "The patient was referred to radiology for an X-ray of their fractured arm.",
+      "relatedTerms": [
+        "X-ray",
+        "MRI",
+        "CT scan",
+        "Ultrasound",
+        "Nuclear Medicine"
+      ],
+      "references": [
+        "American College of Radiology",
+        "Radiological Society of North America"
+      ]
+    },
+    {
+      "term": "Renal",
+      "definition": "Pertaining to the kidneys.",
+      "pronunciation": "REE-nul",
+      "category": "Anatomy, Nephrology",
+      "example": "The doctor ordered a renal function test to assess the patient's kidney health.",
+      "relatedTerms": [
+        "Kidney",
+        "Nephron",
+        "Ureter",
+        "Nephrology",
+        "Renal failure"
+      ],
+      "references": [
+        "National Kidney Foundation",
+        "Merriam-Webster Medical Dictionary"
+      ]
+    },
+    {
+      "term": "Respiration",
+      "definition": "The process of breathing, involving the intake of oxygen and the expulsion of carbon dioxide. It also refers to the cellular process of converting nutrients into energy.",
+      "pronunciation": "res-puh-RAY-shun",
+      "category": "Physiology, Pulmonology",
+      "example": "The nurse monitored the patient's respiration rate, noting it was slightly elevated.",
+      "relatedTerms": [
+        "Breathing",
+        "Ventilation",
+        "Inhalation",
+        "Exhalation",
+        "Lungs",
+        "Diaphragm"
+      ],
+      "references": [
+        "National Heart, Lung, and Blood Institute",
+        "Dorland's Medical Dictionary"
+      ]
+    },
+    {
+      "term": "Rheumatoid Arthritis",
+      "definition": "A chronic autoimmune disease characterized by inflammation of the joints, leading to pain, swelling, stiffness, and potential joint damage.",
+      "pronunciation": "ROO-muh-toyd ar-THRY-tis",
+      "category": "Autoimmune Disease, Rheumatology",
+      "example": "She was diagnosed with rheumatoid arthritis after experiencing persistent joint pain and swelling in her hands.",
+      "relatedTerms": [
+        "Arthritis",
+        "Autoimmune disease",
+        "Inflammation",
+        "Joints",
+        "Synovium",
+        "Rheumatology"
+      ],
+      "references": [
+        "Arthritis Foundation",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Rhinorrhea",
+      "definition": "A condition where the nasal cavity is filled with a significant amount of mucus fluid; commonly known as a runny nose.",
+      "pronunciation": "ry-noh-REE-uh",
+      "category": "Symptom, Otorhinolaryngology",
+      "example": "His rhinorrhea was a prominent symptom of his seasonal allergies.",
+      "relatedTerms": [
+        "Runny nose",
+        "Nasal discharge",
+        "Allergic rhinitis",
+        "Common cold",
+        "Sinusitis"
+      ],
+      "references": [
+        "American Academy of Otolaryngology—Head and Neck Surgery",
+        "MedlinePlus"
+      ]
+    }
+  ],
+  "S": [
+    {
+      "term": "Sepsis",
+      "definition": "A life-threatening condition that arises when the body's response to an infection causes injury to its own tissues and organs.",
+      "pronunciation": "SEP-sis",
+      "category": "Infectious Disease, Critical Care",
+      "example": "The patient developed sepsis after a severe bacterial pneumonia, leading to organ dysfunction.",
+      "relatedTerms": [
+        "Septic shock",
+        "Infection",
+        "Inflammation",
+        "Systemic inflammatory response syndrome (SIRS)"
+      ],
+      "references": [
+        "World Health Organization (WHO)",
+        "Centers for Disease Control and Prevention (CDC)"
+      ]
+    },
+    {
+      "term": "Stroke",
+      "definition": "A medical emergency that occurs when the blood supply to part of the brain is interrupted or reduced, depriving brain tissue of oxygen and nutrients. Brain cells begin to die within minutes.",
+      "pronunciation": "STROHK",
+      "category": "Neurology, Cardiovascular",
+      "example": "After experiencing sudden weakness on one side of her body and difficulty speaking, she was rushed to the hospital and diagnosed with a stroke.",
+      "relatedTerms": [
+        "Ischemic stroke",
+        "Hemorrhagic stroke",
+        "Transient ischemic attack (TIA)",
+        "Cerebrovascular accident (CVA)"
+      ],
+      "references": [
+        "American Stroke Association",
+        "National Institute of Neurological Disorders and Stroke (NINDS)"
+      ]
+    },
+    {
+      "term": "Syndrome",
+      "definition": "A group of symptoms and signs that consistently occur together, or a condition characterized by a set of associated symptoms.",
+      "pronunciation": "SIN-drohm",
+      "category": "General Medical, Diagnostics",
+      "example": "Down syndrome is a genetic disorder caused by the presence of all or part of a third copy of chromosome 21.",
+      "relatedTerms": [
+        "Symptom",
+        "Sign",
+        "Disease",
+        "Condition"
+      ],
+      "references": [
+        "Merriam-Webster Medical Dictionary",
+        "Dorland's Illustrated Medical Dictionary"
+      ]
+    },
+    {
+      "term": "Suture",
+      "definition": "1. A stitch or series of stitches used to close a wound or surgical incision. 2. The act of stitching a wound. 3. A type of fibrous joint found only in the skull.",
+      "pronunciation": "SOO-cher",
+      "category": "Surgery, Anatomy",
+      "example": "The surgeon used absorbable sutures to close the internal layers of the incision.",
+      "relatedTerms": [
+        "Stitch",
+        "Wound closure",
+        "Incision",
+        "Ligature"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "American College of Surgeons"
+      ]
+    },
+    {
+      "term": "Sprain",
+      "definition": "A stretching or tearing of ligaments, the tough bands of fibrous tissue that connect two bones together in your joints.",
+      "pronunciation": "SPRAYN",
+      "category": "Orthopedics, Sports Medicine",
+      "example": "He suffered a severe ankle sprain while playing basketball and had to wear a brace for several weeks.",
+      "relatedTerms": [
+        "Strain",
+        "Ligament",
+        "Tendon",
+        "Dislocation",
+        "Fracture"
+      ],
+      "references": [
+        "American Academy of Orthopaedic Surgeons (AAOS)",
+        "National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS)"
+      ]
+    }
+  ],
+  "T": [
+    {
+      "term": "Tachycardia",
+      "definition": "A condition in which the heart beats faster than normal while at rest. Generally, a heart rate of more than 100 beats per minute.",
+      "pronunciation": "tak-ih-KAHR-dee-uh",
+      "category": "Cardiology",
+      "example": "The patient presented with a persistent tachycardia, prompting further cardiac evaluation.",
+      "relatedTerms": [
+        "Bradycardia",
+        "Arrhythmia",
+        "Palpitations",
+        "Atrial Fibrillation"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "American Heart Association"
+      ]
+    },
+    {
+      "term": "Thrombosis",
+      "definition": "The formation of a blood clot (thrombus) inside a blood vessel, obstructing the flow of blood through the circulatory system.",
+      "pronunciation": "throm-BOH-sis",
+      "category": "Hematology, Vascular Surgery",
+      "example": "Deep vein thrombosis (DVT) is a serious condition that can lead to pulmonary embolism.",
+      "relatedTerms": [
+        "Thrombus",
+        "Embolism",
+        "Anticoagulant",
+        "DVT",
+        "Pulmonary Embolism"
+      ],
+      "references": [
+        "National Heart, Lung, and Blood Institute (NHLBI)",
+        "World Health Organization (WHO)"
+      ]
+    },
+    {
+      "term": "Thyroid",
+      "definition": "A butterfly-shaped gland located in the neck, responsible for producing hormones that regulate metabolism, growth, and development.",
+      "pronunciation": "THY-royd",
+      "category": "Endocrinology",
+      "example": "An underactive thyroid, or hypothyroidism, can cause fatigue and weight gain.",
+      "relatedTerms": [
+        "Hypothyroidism",
+        "Hyperthyroidism",
+        "Thyroid-stimulating hormone (TSH)",
+        "Goiter",
+        "Thyroxine"
+      ],
+      "references": [
+        "American Thyroid Association",
+        "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)"
+      ]
+    },
+    {
+      "term": "Tinnitus",
+      "definition": "The perception of noise or ringing in the ears when no external sound is present.",
+      "pronunciation": "TIN-uh-tus or tin-NIGH-tus",
+      "category": "Otolaryngology (ENT)",
+      "example": "Many people experience temporary tinnitus after exposure to loud noises.",
+      "relatedTerms": [
+        "Hearing loss",
+        "Vertigo",
+        "Ototoxic",
+        "Ménière's disease"
+      ],
+      "references": [
+        "American Tinnitus Association",
+        "National Institute on Deafness and Other Communication Disorders (NIDCD)"
+      ]
+    },
+    {
+      "term": "Tonsillitis",
+      "definition": "Inflammation of the tonsils, two oval-shaped pads of tissue at the back of the throat, often caused by viral or bacterial infection.",
+      "pronunciation": "ton-suh-LY-tis",
+      "category": "Otolaryngology (ENT), Pediatrics",
+      "example": "Recurrent tonsillitis may necessitate a tonsillectomy.",
+      "relatedTerms": [
+        "Tonsils",
+        "Pharyngitis",
+        "Strep throat",
+        "Adenoids",
+        "Tonsillectomy"
+      ],
+      "references": [
+        "American Academy of Otolaryngology—Head and Neck Surgery",
+        "Centers for Disease Control and Prevention (CDC)"
+      ]
+    }
+  ],
+  "U": [
+    {
+      "term": "Ulcer",
+      "definition": "An open sore on an external or internal surface of the body, caused by a break in the skin or mucous membrane that fails to heal.",
+      "pronunciation": "UL-ser",
+      "category": "Pathology/Dermatology/Gastroenterology",
+      "example": "A peptic ulcer can cause severe abdominal pain and bleeding.",
+      "relatedTerms": [
+        "Gastric ulcer",
+        "Duodenal ulcer",
+        "Pressure ulcer",
+        "Lesion",
+        "Erosion"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "WebMD"
+      ]
+    },
+    {
+      "term": "Ultrasonography",
+      "definition": "A diagnostic imaging technique that uses high-frequency sound waves to create real-time images or videos of internal organs or other soft tissue structures, such as blood vessels.",
+      "pronunciation": "ul-truh-suh-NOG-ruh-fee",
+      "category": "Diagnostic Imaging",
+      "example": "During pregnancy, ultrasonography is commonly used to monitor fetal development.",
+      "relatedTerms": [
+        "Ultrasound",
+        "Sonogram",
+        "Echocardiography",
+        "Doppler ultrasound"
+      ],
+      "references": [
+        "American College of Radiology",
+        "National Institutes of Health"
+      ]
+    },
+    {
+      "term": "Uremia",
+      "definition": "A condition involving abnormally high levels of waste products (urea, creatinine, etc.) in the blood, which are normally cleared by the kidneys. It is a symptom of kidney failure.",
+      "pronunciation": "yoo-REE-mee-uh",
+      "category": "Nephrology/Pathology",
+      "example": "Patients with end-stage renal disease often develop uremia, requiring dialysis.",
+      "relatedTerms": [
+        "Azotemia",
+        "Kidney failure",
+        "Renal insufficiency",
+        "Dialysis"
+      ],
+      "references": [
+        "National Kidney Foundation",
+        "Merck Manual"
+      ]
+    },
+    {
+      "term": "Urticaria",
+      "definition": "A skin rash triggered by a reaction to food, medicine, or other irritants, characterized by red, itchy welts (hives) that appear suddenly and can vary in size and shape.",
+      "pronunciation": "ur-tih-KAR-ee-uh",
+      "category": "Dermatology/Allergology",
+      "example": "After eating shellfish, she developed acute urticaria with widespread hives.",
+      "relatedTerms": [
+        "Hives",
+        "Angioedema",
+        "Allergic reaction",
+        "Pruritus"
+      ],
+      "references": [
+        "American Academy of Dermatology",
+        "World Allergy Organization"
+      ]
+    },
+    {
+      "term": "Uterus",
+      "definition": "A hollow, pear-shaped muscular organ located in the female pelvis, between the bladder and the rectum, where a fertilized egg implants and develops during pregnancy.",
+      "pronunciation": "YOO-ter-us",
+      "category": "Anatomy/Gynecology",
+      "example": "The uterus expands significantly to accommodate the growing fetus during gestation.",
+      "relatedTerms": [
+        "Womb",
+        "Endometrium",
+        "Cervix",
+        "Fallopian tube",
+        "Ovary"
+      ],
+      "references": [
+        "Gray's Anatomy",
+        "American College of Obstetricians and Gynecologists"
+      ]
+    }
+  ],
+  "V": [
+    {
+      "term": "Vaccine",
+      "definition": "A biological preparation that provides active acquired immunity to a particular infectious disease. A vaccine typically contains an agent that resembles a disease-causing microorganism and is often made from weakened or killed forms of the microbe, its toxins, or one of its surface proteins.",
+      "pronunciation": "VAK-seen",
+      "category": "Immunology, Pharmacology",
+      "example": "The MMR vaccine protects against measles, mumps, and rubella.",
+      "relatedTerms": [
+        "Vaccination",
+        "Immunization",
+        "Antigen",
+        "Antibody"
+      ],
+      "references": [
+        "World Health Organization",
+        "Centers for Disease Control and Prevention"
+      ]
+    },
+    {
+      "term": "Varicella",
+      "definition": "An acute, highly contagious viral disease caused by the varicella-zoster virus, characterized by a generalized vesicular rash, mild fever, and malaise. Commonly known as chickenpox.",
+      "pronunciation": "var-uh-SEL-uh",
+      "category": "Infectious Disease, Dermatology",
+      "example": "A child with varicella typically develops an itchy rash that turns into fluid-filled blisters.",
+      "relatedTerms": [
+        "Chickenpox",
+        "Varicella-zoster virus",
+        "Herpes zoster",
+        "Shingles"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "National Institute of Allergy and Infectious Diseases"
+      ]
+    },
+    {
+      "term": "Vasodilation",
+      "definition": "The widening of blood vessels, which results from relaxation of smooth muscle cells within the vessel walls. This process increases blood flow to the tissues.",
+      "pronunciation": "vay-zoh-DYE-lay-shun",
+      "category": "Physiology, Cardiology",
+      "example": "During exercise, vasodilation occurs in the muscles to increase oxygen delivery.",
+      "relatedTerms": [
+        "Vasoconstriction",
+        "Blood pressure",
+        "Artery",
+        "Capillary"
+      ],
+      "references": [
+        "American Heart Association",
+        "Guyton and Hall Textbook of Medical Physiology"
+      ]
+    },
+    {
+      "term": "Ventilator",
+      "definition": "A medical device that provides mechanical ventilation by moving breathable air into and out of the lungs, to deliver breaths to a patient who is physically unable to breathe, or breathing insufficiently.",
+      "pronunciation": "VEN-tuh-lay-ter",
+      "category": "Critical Care, Pulmonology, Medical Devices",
+      "example": "Patients with severe respiratory failure often require a ventilator to assist with breathing.",
+      "relatedTerms": [
+        "Intubation",
+        "Respirator",
+        "Mechanical ventilation",
+        "ARDS"
+      ],
+      "references": [
+        "American Thoracic Society",
+        "National Heart, Lung, and Blood Institute"
+      ]
+    },
+    {
+      "term": "Vertigo",
+      "definition": "A sensation of spinning or whirling, often accompanied by nausea, vomiting, and loss of balance. It is a symptom of various conditions, often related to the inner ear or brain.",
+      "pronunciation": "VER-tih-goh",
+      "category": "Neurology, Otolaryngology",
+      "example": "The patient experienced severe vertigo, making it difficult to stand or walk without assistance.",
+      "relatedTerms": [
+        "Dizziness",
+        "Benign paroxysmal positional vertigo (BPPV)",
+        "Ménière's disease",
+        "Nystagmus"
+      ],
+      "references": [
+        "American Academy of Neurology",
+        "Vestibular Disorders Association"
+      ]
+    }
+  ],
+  "W": [
+    {
+      "term": "Wart",
+      "definition": "A small, hard, benign growth on the skin, caused by a virus, especially the human papillomavirus (HPV).",
+      "pronunciation": "/wɔːrt/",
+      "category": "Dermatology",
+      "example": "The patient presented with a common wart on their finger.",
+      "relatedTerms": [
+        "Verruca",
+        "HPV",
+        "Skin lesion",
+        "Papilloma"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "MedlinePlus"
+      ]
+    },
+    {
+      "term": "Wheeze",
+      "definition": "A high-pitched whistling sound made while breathing, typically due to obstruction or narrowing of the airways.",
+      "pronunciation": "/wiːz/",
+      "category": "Pulmonology, Symptom",
+      "example": "The asthmatic child's breathing was accompanied by a distinct wheeze.",
+      "relatedTerms": [
+        "Asthma",
+        "Bronchitis",
+        "Dyspnea",
+        "Stridor"
+      ],
+      "references": [
+        "American Lung Association",
+        "NHS"
+      ]
+    },
+    {
+      "term": "Whiplash",
+      "definition": "An injury to the neck caused by a sudden, forceful back-and-forth movement of the head, often occurring in rear-end car collisions.",
+      "pronunciation": "/ˈwɪplæʃ/",
+      "category": "Orthopedics, Traumatology",
+      "example": "After the car accident, the driver experienced symptoms of whiplash, including neck pain and stiffness.",
+      "relatedTerms": [
+        "Cervical sprain",
+        "Neck injury",
+        "Trauma"
+      ],
+      "references": [
+        "National Institute of Neurological Disorders and Stroke (NINDS)",
+        "WebMD"
+      ]
+    },
+    {
+      "term": "Wilson's Disease",
+      "definition": "A rare, inherited disorder that causes copper to accumulate in the liver, brain, eyes, and other organs, potentially leading to life-threatening organ damage.",
+      "pronunciation": "/ˈwɪlsənz dɪˈziːz/",
+      "category": "Genetics, Hepatology, Neurology",
+      "example": "Early diagnosis of Wilson's disease is crucial to prevent severe neurological and liver complications.",
+      "relatedTerms": [
+        "Copper metabolism",
+        "Kayser-Fleischer rings",
+        "Hepatolenticular degeneration",
+        "Genetic disorder"
+      ],
+      "references": [
+        "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+        "Wilson Disease Association"
+      ]
+    },
+    {
+      "term": "Wound",
+      "definition": "An injury to living tissue caused by a cut, blow, or other impact, typically one in which the skin or another external surface is broken.",
+      "pronunciation": "/wuːnd/",
+      "category": "General Surgery, Emergency Medicine",
+      "example": "The nurse cleaned and dressed the patient's laceration wound.",
+      "relatedTerms": [
+        "Laceration",
+        "Abrasion",
+        "Incision",
+        "Contusion",
+        "Trauma"
+      ],
+      "references": [
+        "World Health Organization (WHO)",
+        "American College of Surgeons"
+      ]
+    }
+  ],
+  "X": [
+    {
+      "term": "Xanthoma",
+      "definition": "A yellow-orange nodule or plaque in the skin, often on the eyelids, elbows, or knees, caused by the accumulation of lipid-laden macrophages (foam cells) and associated with hyperlipidemia.",
+      "pronunciation": "/zanˈθoʊmə/",
+      "category": "Dermatology, Pathology",
+      "example": "The patient presented with multiple xanthomas on their eyelids, prompting an investigation into their cholesterol levels.",
+      "relatedTerms": [
+        "Xanthelasma",
+        "Hyperlipidemia",
+        "Atherosclerosis",
+        "Lipidosis"
+      ],
+      "references": [
+        "Dorland's Medical Dictionary",
+        "Harrison's Principles of Internal Medicine"
+      ]
+    },
+    {
+      "term": "Xeroderma",
+      "definition": "A condition characterized by abnormally dry skin, often due to a deficiency of sebaceous secretions or a genetic predisposition.",
+      "pronunciation": "/zɪəroʊˈdɜːrmə/",
+      "category": "Dermatology",
+      "example": "Individuals with xeroderma often experience itching and scaling, especially in dry environments.",
+      "relatedTerms": [
+        "Xerosis",
+        "Ichthyosis",
+        "Eczema",
+        "Atopic dermatitis"
+      ],
+      "references": [
+        "Merriam-Webster Medical Dictionary",
+        "Fitzpatrick's Dermatology in General Medicine"
+      ]
+    },
+    {
+      "term": "X-ray",
+      "definition": "A form of electromagnetic radiation with short wavelengths, capable of penetrating solids and ionizing gases, widely used in medicine for diagnostic imaging (radiography) and therapeutic purposes (radiotherapy).",
+      "pronunciation": "/ˈɛks reɪ/",
+      "category": "Radiology, Diagnostic Imaging",
+      "example": "The doctor ordered an X-ray of the patient's chest to check for pneumonia.",
+      "relatedTerms": [
+        "Radiography",
+        "Computed Tomography (CT)",
+        "Magnetic Resonance Imaging (MRI)",
+        "Radiation"
+      ],
+      "references": [
+        "Mayo Clinic",
+        "Radiological Society of North America (RSNA)"
+      ]
+    },
+    {
+      "term": "Xenograft",
+      "definition": "A tissue or organ graft transferred from a donor of one species to a recipient of another species.",
+      "pronunciation": "/ˈzɛnəˌɡræft/",
+      "category": "Transplantation, Surgery",
+      "example": "Porcine heart valves are commonly used as xenografts in human cardiac surgery.",
+      "relatedTerms": [
+        "Allograft",
+        "Autograft",
+        "Isograft",
+        "Immunosuppression"
+      ],
+      "references": [
+        "National Institutes of Health (NIH)",
+        "Journal of Heart and Lung Transplantation"
+      ]
+    },
+    {
+      "term": "Xerostomia",
+      "definition": "Dryness of the mouth resulting from reduced or absent salivary flow, often a side effect of medications, radiation therapy, or certain systemic diseases like Sjögren's syndrome.",
+      "pronunciation": "/zɪəroʊˈstoʊmiə/",
+      "category": "Dentistry, Internal Medicine, Pharmacology",
+      "example": "The patient complained of persistent xerostomia, which was attributed to their antidepressant medication.",
+      "relatedTerms": [
+        "Sjögren's syndrome",
+        "Salivary glands",
+        "Hyposalivation",
+        "Sialorrhea"
+      ],
+      "references": [
+        "American Dental Association (ADA)",
+        "UpToDate"
+      ]
+    }
+  ],
+  "Y": [
+    {
+      "term": "Yaws",
+      "definition": "A chronic, infectious tropical disease caused by the bacterium *Treponema pallidum pertenue*, characterized by skin lesions that resemble raspberries. It primarily affects the skin, bones, and joints.",
+      "pronunciation": "/jɔːz/",
+      "category": "Infectious Disease, Dermatology, Tropical Medicine",
+      "example": "The patient presented with multiple papillomatous lesions on the skin, consistent with yaws, after returning from a tropical region.",
+      "relatedTerms": [
+        "Treponema pallidum",
+        "Syphilis",
+        "Pinta",
+        "Bejel",
+        "Spirochete"
+      ],
+      "references": [
+        "World Health Organization (WHO)",
+        "Centers for Disease Control and Prevention (CDC)"
+      ]
+    },
+    {
+      "term": "Yellow Fever",
+      "definition": "An acute viral hemorrhagic disease transmitted by infected mosquitoes, characterized by fever, chills, headache, muscle aches, and in severe cases, jaundice (yellowing of the skin and eyes) and bleeding.",
+      "pronunciation": "/ˈjɛloʊ ˈfiːvər/",
+      "category": "Infectious Disease, Virology, Tropical Medicine",
+      "example": "Travelers to endemic areas are advised to receive the yellow fever vaccine to prevent infection.",
+      "relatedTerms": [
+        "Mosquito-borne disease",
+        "Arbovirus",
+        "Jaundice",
+        "Hemorrhagic fever",
+        "Aedes aegypti"
+      ],
+      "references": [
+        "World Health Organization (WHO)",
+        "Centers for Disease Control and Prevention (CDC)"
+      ]
+    },
+    {
+      "term": "Yersinia",
+      "definition": "A genus of Gram-negative bacteria belonging to the family Enterobacteriaceae. Several species are pathogenic to humans, including *Yersinia pestis* (causing plague), *Yersinia enterocolitica*, and *Yersinia pseudotuberculosis* (causing yersiniosis).",
+      "pronunciation": "/jərˈsɪniə/",
+      "category": "Microbiology, Bacteriology, Infectious Disease",
+      "example": "Laboratory tests confirmed the presence of *Yersinia enterocolitica* as the cause of the patient's gastroenteritis.",
+      "relatedTerms": [
+        "Plague",
+        "Yersiniosis",
+        "Enterobacteriaceae",
+        "Gram-negative bacteria",
+        "Zoonotic disease"
+      ],
+      "references": [
+        "Centers for Disease Control and Prevention (CDC)",
+        "National Institutes of Health (NIH)"
+      ]
+    },
+    {
+      "term": "Yolk Sac",
+      "definition": "A membranous sac attached to the embryo, which in humans is vestigial but plays a crucial role in early embryonic development by providing nutrients, forming early blood cells, and contributing to the development of the gut.",
+      "pronunciation": "/joʊk sæk/",
+      "category": "Embryology, Anatomy",
+      "example": "During the first trimester ultrasound, the yolk sac was clearly visible, indicating early fetal development.",
+      "relatedTerms": [
+        "Embryo",
+        "Fetus",
+        "Amnion",
+        "Chorion",
+        "Allantois",
+        "Gestation"
+      ],
+      "references": [
+        "Gray's Anatomy",
+        "Netter's Atlas of Human Anatomy"
+      ]
+    }
+  ],
+  "Z": [
+    {
+      "term": "Zygote",
+      "definition": "The cell formed by the union of a male gamete (sperm) and a female gamete (ovum); the first diploid cell formed after fertilization.",
+      "pronunciation": "ZY-gote",
+      "category": "Embryology, Genetics",
+      "example": "After successful fertilization, the resulting zygote begins a series of rapid cell divisions.",
+      "relatedTerms": [
+        "Gamete",
+        "Fertilization",
+        "Embryo",
+        "Blastocyst"
+      ],
+      "references": [
+        "Medical Dictionary for the Health Professions and Nursing",
+        "Biology textbooks"
+      ]
+    },
+    {
+      "term": "Zoonosis",
+      "definition": "An infectious disease that is transmitted between species from animals to humans (or vice versa).",
+      "pronunciation": "zoo-uh-NO-sis",
+      "category": "Epidemiology, Infectious Disease",
+      "example": "Rabies is a classic example of a zoonosis, transmitted from infected animals to humans.",
+      "relatedTerms": [
+        "Epidemic",
+        "Pandemic",
+        "Vector-borne disease",
+        "Anthrax"
+      ],
+      "references": [
+        "World Health Organization (WHO)",
+        "Centers for Disease Control and Prevention (CDC)"
+      ]
+    },
+    {
+      "term": "Zollinger-Ellison Syndrome",
+      "definition": "A rare condition in which tumors (gastrinomas) form in the pancreas or duodenum, producing excessive amounts of gastrin, leading to severe peptic ulcers and diarrhea.",
+      "pronunciation": "ZOL-in-jer EL-li-son SIN-drome",
+      "category": "Gastroenterology, Endocrinology",
+      "example": "A patient presenting with recurrent, severe peptic ulcers unresponsive to standard treatment might be investigated for Zollinger-Ellison Syndrome.",
+      "relatedTerms": [
+        "Gastrinoma",
+        "Peptic ulcer",
+        "Hypergastrinemia",
+        "MEN1"
+      ],
+      "references": [
+        "Harrison's Principles of Internal Medicine",
+        "Mayo Clinic"
+      ]
+    },
+    {
+      "term": "Zoster",
+      "definition": "A viral disease characterized by a painful skin rash with blisters in a localized area, caused by the reactivation of the varicella-zoster virus (the same virus that causes chickenpox). Commonly known as shingles.",
+      "pronunciation": "ZOS-ter",
+      "category": "Dermatology, Virology, Infectious Disease",
+      "example": "The elderly patient developed a painful zoster rash on her torso, indicating a reactivation of the chickenpox virus.",
+      "relatedTerms": [
+        "Shingles",
+        "Herpes Zoster",
+        "Varicella-zoster virus",
+        "Postherpetic neuralgia"
+      ],
+      "references": [
+        "CDC",
+        "Dermatology textbooks"
+      ]
+    },
+    {
+      "term": "Zymogen",
+      "definition": "An inactive precursor of an enzyme, requiring a biochemical change (such as hydrolysis) to become an active enzyme.",
+      "pronunciation": "ZY-moh-jen",
+      "category": "Biochemistry, Physiology",
+      "example": "Pepsinogen is a zymogen that is converted to the active enzyme pepsin in the acidic environment of the stomach.",
+      "relatedTerms": [
+        "Enzyme",
+        "Proenzyme",
+        "Activation",
+        "Pepsinogen"
+      ],
+      "references": [
+        "Lehninger Principles of Biochemistry",
+        "Medical Physiology textbooks"
+      ]
+    }
+  ]
+}

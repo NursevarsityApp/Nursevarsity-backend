@@ -1,0 +1,130 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nursevarsity-app
+  namespace: nursevarsity
+  labels:
+    app: nursevarsity-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: nursevarsity-app
+  template:
+    metadata:
+      labels:
+        app: nursevarsity-app
+      annotations:
+        # Add checksum annotation to force restart on config changes
+        # checksum/config: {{ include (print $.Template.BasePath "/configmap.yaml") . | sha256sum }}
+        checksum/config: "static-placeholder"
+    spec:
+      serviceAccountName: nursevarsity-sa
+      containers:
+        - name: nursevarsity-app
+          image: 741044885332.dkr.ecr.us-east-2.amazonaws.com/my-nursevarsity-app:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 3000
+          envFrom:
+            - secretRef:
+                name: nursevarsity-exam-secrets
+            - configMapRef:
+                name: nursevarsity-app-config
+          # Health checks
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 3000
+            initialDelaySeconds: 30
+            periodSeconds: 10
+            failureThreshold: 3
+            timeoutSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 3000
+            initialDelaySeconds: 45
+            periodSeconds: 20
+            failureThreshold: 3
+            timeoutSeconds: 5
+          # Resource limits
+          resources:
+            requests:
+              memory: "256Mi"
+              cpu: "250m"
+            limits:
+              memory: "512Mi"
+              cpu: "500m"
+          # Security context
+          securityContext:
+            allowPrivilegeEscalation: false
+            runAsNonRoot: true
+            runAsUser: 1000
+            capabilities:
+              drop:
+                - ALL
+      # Pod security context
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        fsGroup: 2000
+      # Image pull secret (if needed)
+      imagePullSecrets:
+        - name: ecr-registry-secret
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: nursevarsity-app-service
+  namespace: nursevarsity
+  labels:
+    app: nursevarsity-app
+spec:
+  type: LoadBalancer
+  selector:
+    app: nursevarsity-app
+  ports:
+    - name: http
+      port: 80
+      targetPort: 3000
+      protocol: TCP
+    - name: metrics
+      port: 3001
+      targetPort: 3001
+      protocol: TCP
+  # Session affinity for sticky sessions
+  sessionAffinity: ClientIP
+  sessionAffinityConfig:
+    clientIP:
+      timeoutSeconds: 10800
+
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: nursevarsity-app-ingress
+  namespace: nursevarsity
+  annotations:
+    kubernetes.io/ingress.class: alb
+    alb.ingress.kubernetes.io/scheme: internet-facing
+    alb.ingress.kubernetes.io/target-type: ip
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-2:741044885332:certificate/ffcc6469-b46b-4ae3-a85d-e4b72c7c5748
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTP":80},{"HTTPS":443}]'
+    alb.ingress.kubernetes.io/ssl-redirect: "443"
+    alb.ingress.kubernetes.io/healthcheck-path: /health
+    alb.ingress.kubernetes.io/healthcheck-protocol: HTTP
+    alb.ingress.kubernetes.io/success-codes: "200"
+spec:
+  rules:
+    - host: api.nursevarsity.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: nursevarsity-app-service
+                port:
+                  number: 80
